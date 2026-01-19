@@ -1,0 +1,16 @@
+Varience of navie Bayes:
+
+1.Gaussian NB(Continuous data (e.g., height, weight))
+2.Multinomial NB(Text data (word counts))
+3.Bernoulli NB(Binary data (yes/no, 0/1))
+
+----------------------------------------------------------------------------------------------------------------------------------------
+knn
+ |
+ |--Classification
+ |--Regression
+
+optimized knn trees
+
+1.kd trees(for less Tc)
+2.Ball tree
