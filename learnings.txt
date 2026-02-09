@@ -12,5 +12,5 @@ knn
 
 optimized knn trees
 
-1.kd trees(for less Tc)
-2.Ball tree
+1.kd trees
+2.Ball tree(for reducing tc)
